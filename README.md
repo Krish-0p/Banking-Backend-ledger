@@ -214,7 +214,7 @@ bankcore-api/
 ```json
 // Request Body
 {
-  "name": "Krish Mehta",
+  "name": "Krish Shejwal",
   "email": "krish@example.com",
   "password": "SecurePass@123"
 }
@@ -431,11 +431,11 @@ EMAIL_FROM=BankCore <your_email@gmail.com>
 
 ## 📬 Contact
 
-**Krish Mehta**
+**Krish Shejwal**
 B.Tech Information Technology — A.P. Shah Institute of Technology, Mumbai
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/your-profile)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/your-username)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/krish-shejwal/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/Krish-0p)
 
 ---
 
